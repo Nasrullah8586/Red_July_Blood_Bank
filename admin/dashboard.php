@@ -115,7 +115,7 @@ $adminRole = htmlspecialchars(
     <div class="row g-4">
 
         <div class="col-md-6 col-lg-3">
-            <a href="all_requests.php" class="dashboard-card">
+            <a href="all_requests.php?status=All" class="dashboard-card">
                 <div class="card border-0 shadow-sm h-100">
                     <div class="card-body">
                         <h6 class="text-muted">Total Requests</h6>
@@ -129,7 +129,7 @@ $adminRole = htmlspecialchars(
         </div>
 
         <div class="col-md-6 col-lg-3">
-            <a href="all_requests.php" class="dashboard-card">
+            <a href="all_requests.php?status=Pending" class="dashboard-card">
                 <div class="card border-0 shadow-sm h-100">
                     <div class="card-body">
                         <h6 class="text-muted">Pending Requests</h6>
@@ -143,7 +143,7 @@ $adminRole = htmlspecialchars(
         </div>
 
         <div class="col-md-6 col-lg-3">
-            <a href="all_requests.php" class="dashboard-card">
+            <a href="all_requests.php?status=Approved" class="dashboard-card">
                 <div class="card border-0 shadow-sm h-100">
                     <div class="card-body">
                         <h6 class="text-muted">Approved Requests</h6>
@@ -157,7 +157,7 @@ $adminRole = htmlspecialchars(
         </div>
 
         <div class="col-md-6 col-lg-3">
-            <a href="all_requests.php" class="dashboard-card">
+            <a href="all_requests.php?status=Rejected" class="dashboard-card">
                 <div class="card border-0 shadow-sm h-100">
                     <div class="card-body">
                         <h6 class="text-muted">Rejected Requests</h6>
