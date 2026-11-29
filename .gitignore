@@ -1,0 +1,17 @@
+# Sensitive configuration
+/db.php
+/test.php
+/.env
+/.env.*
+
+# Local and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+/admin/create_super_admin.php
